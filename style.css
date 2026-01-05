@@ -1,0 +1,62 @@
+body {
+    background-color: peachpuff;
+    font-family: 'Times New Roman', Times, serif;
+}
+h1 {
+    color: gray;
+    font-family: 'Times New Roman', Times, serif;
+}
+h2 {
+   font-family: 'Times New Roman', Times, serif;
+}
+h3 {
+   font-family: 'Times New Roman', Times, serif;
+
+}
+a {
+  color: slateblue;
+}
+nav ul {
+    background-color: saddlebrown;
+    border-color: beige;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    padding: 10px;
+}
+nav ul li {
+    color: papayawhip;
+    margin-right: 10px;
+    margin-left: 10px;
+    list-style-type: none;
+    display:inline;
+}
+nav ul li a {
+    color: olive;
+    text-decoration: none;
+}
+img{
+    border-radius: 30px;
+}
+table,th,td {
+    border: solid 2px honeydew;
+    border-collapse: collapse;
+}
+div {
+    position: relative;
+    padding-bottom: 40%;
+}
+tr{
+    background-color: palegoldenrod;
+}
+th,td {
+    vertical-align: top;
+    text-align: left;
+    padding: 5px;
+    color: purple;
+}
+iframe{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
